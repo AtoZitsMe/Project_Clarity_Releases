@@ -16,13 +16,13 @@ You need a 64-bit Windows 10 or 11 PC.
 
 ## Playing together
 
-- One player picks **Host** in the main menu and shares the join code shown on screen.
-- The others pick **Join** and type that code.
+- One player picks **HOST CO-OP** in the main menu and shares the join code shown on screen.
+- The others pick **JOIN WITH CODE** and type that code.
 - Everyone must be on the same build, so download the newest release together.
 
 ## Tell us what you think
 
-Press **F8** in the game to send feedback. It sends your note, a screenshot and some basic details about your game (build version, where you were) to the developer's Discord. Nothing is sent unless you press Send.
+Press **F8** in the game to send feedback. It sends your note, a screenshot and some basic details about your game to the developer's Discord. Nothing is sent unless you press Send.
 
 ## Good to know
 
